@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 适配国外社交App的预览标题 -->
+  <meta property="og:title" content="Coffee Table Collection">
+  <meta property="og:type" content="website">
+  <meta property="og:description" content="High-quality coffee table product display">
+  <title>Coffee Table Collection</title>
+  <style>
+    /* 适配手机/电脑，国外客户浏览更友好 */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #ffffff;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      color: #333333;
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 24px;
+      color: #222222;
+    }
+    /* 图片画廊布局，自动适配屏幕大小 */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 15px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+      box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+      /* 点击图片可放大查看 */
+      cursor: zoom-in;
+      transition: transform 0.2s;
+    }
+    .gallery img:hover {
+      transform: scale(1.02);
+    }
+    /* 适配国外低速网络，图片懒加载 */
+    img {
+      loading: lazy;
+    }
+  </style>
+</head>
+<body>
+  <h1>Coffee Table Product Gallery</h1>
+  <div class="gallery">
+    <!-- 👇 替换成你自己的6张茶几图文件名（保持格式一致） -->
+    <img src="table1.png" alt="Coffee Table 1 - High Quality Furniture">
+    <img src="table2.png" alt="Coffee Table 2 - Modern Design">
+    <img src="table3.png" alt="Coffee Table 3 - Durable Material">
+    <img src="table4.png" alt="Coffee Table 4 - Stylish Appearance">
+    <img src="table5.png" alt="Coffee Table 5 - Customizable Size">
+    <img src="table6.png" alt="Coffee Table 6 - Competitive Price">
+  </div>
+
+  <!-- 可选：添加简单的版权说明（商用更合规） -->
+  <p style="text-align: center; margin-top: 30px; font-size: 12px; color: #666;">
+    © 2026 Furniture Company - All Rights Reserved
+  </p>
+</body>
+</html>
